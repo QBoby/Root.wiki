@@ -1,3 +1,4 @@
+Root Wiki V0.0.1 
 ## Project
 Our goal is to create a financially sustainable earning system guaranteeing high interests to our investors. Collecting fees from transactions that will be automatically staking on our DAPP.
 How do I get such high interest from fees?
